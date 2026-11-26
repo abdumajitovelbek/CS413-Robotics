@@ -8,5 +8,3 @@ I ran the physical robot twice along the same 15-segment route shaped like `66`.
 | [run_A_odometry.csv](./run_A_odometry.csv) | Recording from Run A, when heading was estimated from the difference between the left and right wheel distances. |
 | [run_B_gyro.csv](./run_B_gyro.csv) | Recording from Run B, when heading was estimated by adding up the angle changes measured with the gyroscope. |
 | [Lab10_analysis.ipynb](./Lab10_analysis.ipynb) | Colab notebook that loads both recordings, reconstructs the paths, and compares heading and distance errors for each segment. |
-
-To reproduce the plots, open the notebook in Colab, run all cells, and select both CSV files together when prompted.
